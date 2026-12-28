@@ -22,7 +22,7 @@ A simple Python-based weather application that retrieves and displays current we
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Obsidian8921/weather-api-integration.git
 ```
 
 ### 2. Navigate to the Project Directory
